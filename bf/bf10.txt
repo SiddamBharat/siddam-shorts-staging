@@ -1,0 +1,72 @@
+Docker Compose vs Kubernetes explained simply: both run containers, but they solve different problems. Docker Compose runs a few containers on one machine from one simple file. Kubernetes runs containers across a cluster of machines and keeps them healthy on its own. In this beginner-friendly guide you'll see what each one does, where each one shines, where each one struggles, and a simple way to decide which one to use for your project.
+
+You'll learn:
+- What a container is, and why real apps need more than one
+- How Docker Compose works: docker-compose.yaml, compose up and compose down
+- Where Compose shines, and its limits (one machine, manual scaling, downtime)
+- How Kubernetes works: desired state and the control loop
+- Pods, deployments, services and the control plane
+- Self-healing, auto scaling and rolling updates
+- Docker Compose vs Kubernetes side by side
+- The cost of Kubernetes, and managed options like EKS, GKE and AKS
+- A simple way to decide which one to use
+
+Chapters:
+0:00 Compose vs Kubernetes: the wrong question
+0:20 What is a container?
+0:41 Docker Compose: one file, one command
+1:07 Where Compose shines
+1:20 Where Compose struggles
+1:38 Kubernetes: tell it the state you want
+1:58 Pods, deployments, services, control plane
+2:17 Self-healing, scaling, rolling updates
+2:41 Compose vs Kubernetes side by side
+3:10 The cost of Kubernetes (and managed EKS, GKE, AKS)
+3:31 Which one should you use?
+3:51 Recap
+
+What each part covers:
+
+Compose vs Kubernetes: the wrong question - People often ask which tool is better, but Docker Compose and Kubernetes are built for different jobs. The better question is how many machines you run on and how much you need the system to look after itself.
+
+What is a container? - A container packages your app together with everything it needs to run, so it behaves the same on a laptop, a test server or in the cloud. Real apps usually need several containers working together, such as a web app, a database and a cache.
+
+Docker Compose: one file, one command - With Compose you describe all your containers in one docker-compose.yaml file. One command, docker compose up, starts everything, and docker compose down stops it again. It is simple, readable and quick to learn.
+
+Where Compose shines - Compose is great for local development, demos, small projects and single-server apps. A new teammate can clone the repo, run one command and have the whole stack running in minutes.
+
+Where Compose struggles - Compose runs on one machine. If that machine goes down, your app goes down. Scaling is manual, and updates usually mean a short moment of downtime.
+
+Kubernetes: tell it the state you want - Kubernetes works on desired state. You tell it what you want running, for example three copies of your app, and its control loop keeps checking reality and fixing any difference on its own.
+
+Pods, deployments, services, control plane - A pod is the smallest unit that runs your containers. A deployment manages copies of pods. A service gives them one stable address. The control plane is the brain that makes all the decisions across the cluster.
+
+Self-healing, scaling, rolling updates - If a pod crashes, Kubernetes replaces it. When traffic grows, it can add more copies automatically. When you ship a new version, it swaps pods gradually so users see no downtime.
+
+Compose vs Kubernetes side by side - Compose: one machine, simple setup, manual scaling. Kubernetes: many machines, self-healing, auto scaling and rolling updates, but more to learn and run.
+
+The cost of Kubernetes - Kubernetes brings real complexity and running costs. Managed services such as Amazon EKS, Google GKE and Azure AKS run the control plane for you and take away much of that work.
+
+Which one should you use? - Start with Docker Compose for local work and small apps. Move to Kubernetes when you need high availability, many services, or automatic scaling across machines.
+
+FAQ:
+
+Is Kubernetes a replacement for Docker?
+No. Docker builds and runs containers. Kubernetes orchestrates containers across many machines.
+
+Can I use Docker Compose in production?
+Yes, for small apps on a single server. For high availability and auto scaling across machines, Kubernetes is the better fit.
+
+What is the difference between EKS, GKE and AKS?
+They are managed Kubernetes services from AWS, Google Cloud and Microsoft Azure. Each runs the control plane for you.
+
+Should beginners learn Docker Compose or Kubernetes first?
+Learn Docker and Docker Compose first. They teach the container basics that Kubernetes builds on.
+
+Want to go deeper? Watch my full course: "Generative AI Full Course for Beginners (2026) | Learn AI in 2 Hours".
+
+Music: "Immer Zusammen" by Spiegelstadt - Epidemic Sound
+
+Subscribe for AI and system design explained simply.
+
+#docker #kubernetes #dockercompose #devops #systemdesign #containers

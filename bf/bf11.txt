@@ -1,0 +1,72 @@
+Post-quantum cryptography explained simply: a powerful enough quantum computer could break most of the encryption that protects the internet today. Post-quantum cryptography is how we get ready before that day comes. In this beginner-friendly guide you'll see how encryption works now, why quantum computers threaten it, what the new NIST standards are, and what is already changing in your browser and apps.
+
+You'll learn:
+- How public key cryptography like RSA protects your data today
+- How Shor's algorithm lets quantum computers break RSA and elliptic curves
+- Why symmetric encryption like AES only needs longer keys
+- The 'harvest now, decrypt later' threat
+- What post-quantum cryptography is, and why it runs on normal computers
+- Lattice-based and hash-based cryptography, simply explained
+- The NIST standards: ML-KEM (Kyber), ML-DSA (Dilithium) and SLH-DSA
+- How Chrome, Firefox, Cloudflare and Signal already use it
+- Why migration is hard, and what crypto agility means
+
+Chapters:
+0:00 Can quantum computers break encryption?
+0:19 How your data is protected today (RSA)
+0:48 Quantum computers and Shor's algorithm
+1:12 Why AES is safer (Grover's algorithm)
+1:33 Harvest now, decrypt later
+1:58 What is post-quantum cryptography?
+2:15 The math: lattices and noise
+2:36 NIST standards: ML-KEM, ML-DSA, SLH-DSA
+3:00 Already rolling out: Chrome, Firefox, Signal
+3:21 Migration and crypto agility
+3:42 Recap
+
+What each part covers:
+
+Can quantum computers break encryption? - Today's internet security rests on math problems that normal computers cannot solve in any useful time. A large enough quantum computer changes that for some of the most widely used methods.
+
+How your data is protected today (RSA) - Public key cryptography such as RSA and elliptic curves lets two strangers agree on a secret over an open network. It protects HTTPS, banking, messaging and software updates, and it relies on problems like factoring huge numbers being very hard.
+
+Quantum computers and Shor's algorithm - Shor's algorithm lets a powerful quantum computer solve factoring and the discrete logarithm problem quickly. That would break RSA and elliptic curve cryptography, the backbone of public key security.
+
+Why AES is safer (Grover's algorithm) - Symmetric encryption like AES is affected far less. Grover's algorithm only speeds up brute force, so using longer keys, such as AES-256, keeps it safe.
+
+Harvest now, decrypt later - Attackers can record encrypted traffic today and store it until quantum computers are ready. Data that must stay secret for many years is already at risk, which is why the move is happening now.
+
+What is post-quantum cryptography? - Post-quantum cryptography uses new math problems that quantum computers are not known to solve easily. It runs on ordinary computers and phones, so no quantum hardware is needed to use it.
+
+The math: lattices and noise - Many new schemes are lattice-based: finding a hidden point in a huge grid when small random noise has been added is extremely hard. Hash-based signatures rely only on well-studied hash functions.
+
+NIST standards: ML-KEM, ML-DSA, SLH-DSA - NIST has published standards: ML-KEM (based on Kyber) for key exchange, ML-DSA (based on Dilithium) for digital signatures, and SLH-DSA, a hash-based signature scheme.
+
+Already rolling out: Chrome, Firefox, Signal - Chrome, Firefox and Cloudflare already support hybrid post-quantum key exchange, and Signal has added post-quantum protection to its protocol, so many people already use it without noticing.
+
+Migration and crypto agility - Swapping cryptography across every system, device and library takes years. Crypto agility means designing systems so algorithms can be replaced easily when needed.
+
+FAQ:
+
+Can quantum computers break encryption today?
+Not yet. Current quantum computers are far too small, but organisations are preparing early because of harvest now, decrypt later.
+
+What is post-quantum cryptography in simple words?
+New encryption and signature methods built on math problems that quantum computers are not known to solve quickly, running on normal computers.
+
+Is AES-256 quantum safe?
+It is considered safe, because Grover's algorithm only halves the effective key strength.
+
+What is ML-KEM?
+The NIST standard for post-quantum key exchange, based on the Kyber algorithm.
+
+Do I need to do anything as a user?
+Mostly no. Keep your browser, apps and operating system updated, and you get the new protection as it rolls out. Developers and IT teams should start listing where their systems use RSA and elliptic curves.
+
+Want to go deeper? Watch my full course: "Generative AI Full Course for Beginners (2026) | Learn AI in 2 Hours".
+
+Music: "Make up Your Mind" by Hanna Lindgren - Epidemic Sound
+
+Subscribe for AI and system design explained simply.
+
+#postquantum #cryptography #quantumcomputing #cybersecurity #encryption #nist
