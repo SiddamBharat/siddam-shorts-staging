@@ -1,0 +1,71 @@
+{
+ "title": "Digital Marketing with AI: A Step-by-Step Beginner Course",
+ "subtitle": "Use ChatGPT, Claude and Gemini to research, write, post, email, advertise and measure, with one real brand example",
+ "desc": "<p>“This course contains the use of artificial intelligence.”</p>\n<p>Learn digital marketing with AI from zero, step by step, by marketing one small brand from start to finish. Across 12 short lessons we take Kettle &amp; Co, a small online tea brand, from zero awareness to a complete AI-assisted campaign.</p>\n<p>Every lesson explains one marketing idea in plain English, shows the AI workflow with example prompts, and ends with homework you can do the same day. No paid tools are needed: the free versions of ChatGPT, Claude or Gemini are enough.</p>\n<p><strong>What you will do in this course:</strong></p>\n<ul>\n<li>Understand the marketing funnel in the AI era, and where AI really helps</li>\n<li>Research customers, build personas and study competitors with AI</li>\n<li>Write a positioning statement and a brand voice guide that keeps AI on-brand</li>\n<li>Plan a content strategy and a 30-day content calendar</li>\n<li>Write copy with AIDA and PAS, and edit AI drafts so they sound human</li>\n<li>Create AI images and short videos for marketing, labeled honestly</li>\n<li>Do SEO and AEO: keywords, search intent, content briefs and pages AI answers can quote</li>\n<li>Run social media with AI: platforms, repurposing, captions, community and measuring</li>\n<li>Build an email list, a welcome series, automated flows and segments</li>\n<li>Test Google and Meta ads on a small budget and judge them by cost per result</li>\n<li>Read marketing analytics with AI: north star metric, UTM tags and weekly reviews</li>\n<li>Put it all together into a weekly routine and a 30-day plan</li>\n</ul>\n<p>Throughout the course you will follow clear rules for using AI responsibly: AI drafts, you decide; check every fact, price and claim; use real products and real stories; and keep a human in every customer conversation.</p>\n<p>The lessons use animated visuals and an AI-generated narration voice. All course content was planned, written and reviewed by the instructor.</p>",
+ "goals": [
+  "Use AI tools like ChatGPT, Claude and Gemini across every step of digital marketing",
+  "Research customers, build personas and write a brand voice guide with AI",
+  "Plan a 30-day content calendar and write copy with AIDA and PAS prompts",
+  "Do SEO and AEO, social media, email automation and small-budget Google and Meta ads with AI",
+  "Measure results with a north star metric, UTM tags and a weekly AI review, and follow a 30-day plan"
+ ],
+ "reqs": [
+  "No marketing experience needed",
+  "A free account on ChatGPT, Claude or Gemini is enough"
+ ],
+ "who": [
+  "Beginners, students and career switchers who want to learn digital marketing with AI",
+  "Small business owners, founders and freelancers who market their own products",
+  "Marketers who want to use AI to work faster without losing quality"
+ ],
+ "welcome": "Welcome to Digital Marketing with AI! Over 12 short lessons we'll market one small brand, Kettle & Co, from zero to a full AI-assisted campaign. Do the homework at the end of each lesson, it takes minutes and makes everything stick. Enjoy the course!",
+ "congrats": "Congratulations on finishing Digital Marketing with AI! You now have a complete workflow: research, positioning, content, copy, search, social, email, ads and analytics. Start your 30-day plan this week, and keep improving your prompt library. Good luck, and please leave a review to tell me what helped you most.",
+ "sections": [
+  [
+   "Foundations",
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   "Content and copy",
+   [
+    4,
+    5,
+    6
+   ]
+  ],
+  [
+   "Getting found and building community",
+   [
+    7,
+    8,
+    9
+   ]
+  ],
+  [
+   "Ads, analytics and your workflow",
+   [
+    10,
+    11,
+    12
+   ]
+  ]
+ ],
+ "lectures": {
+  "1": "Digital marketing in the AI era: the funnel and where AI helps",
+  "2": "Know your customer with AI: research, personas and competitors",
+  "3": "Positioning and brand voice with AI",
+  "4": "Content strategy and a 30-day calendar with AI",
+  "5": "AI copywriting: AIDA, PAS and brand-voice prompts",
+  "6": "AI images and short videos for marketing",
+  "7": "SEO and AEO with AI",
+  "8": "Social media marketing with AI",
+  "9": "Email marketing and automation with AI",
+  "10": "Paid ads with AI: Google and Meta",
+  "11": "Marketing analytics with AI",
+  "12": "Your AI marketing workflow: full campaign and 30-day plan"
+ }
+}
