@@ -1,0 +1,80 @@
+Free Generative AI course for beginners (2027): this is the course trailer, so start here. 42 short lessons teach you to use generative AI tools like ChatGPT, Claude, Gemini and Copilot with confidence and good judgment, with no jargon and no coding.
+
+Everyone is talking about ChatGPT, Claude, Gemini and Copilot, but most people use them like a search box, get average answers and never quite trust what comes back. This free course fixes that, one short lesson at a time.
+
+What's inside the course:
+- How generative AI really works (tokens, training, attention, reasoning models) in plain English
+- Prompting that gets useful results the first time
+- Creating text, images, audio and video with AI
+- RAG, tool use, AI agents and MCP explained simply
+- Using AI safely: privacy, copyright, bias, deepfakes and the new AI labelling rules
+
+Watch the full course in order (playlist): https://www.youtube.com/playlist?list=PLRVMkEyPB3qA
+Next: Lesson 01: Introduction to Generative AI for Beginners https://www.youtube.com/watch?v=aUSIQLoyoEk&list=PLRVMkEyPB3qA
+
+Take this same course on Udemy (quizzes, glossary, one-page cheat sheet and a 50-prompt library):
+https://www.udemy.com/course/generative-ai-for-beginners-zero-to-confident-ai-user/?referralCode=812F393ED070644D5387
+
+Learning resources for this course:
+https://drive.google.com/drive/folders/1LZ8YAs705Y0VsmCLFBXR2wOJkm73eTaf?usp=sharing
+
+Who this course is for:
+- Complete beginners who want to understand AI without jargon
+- Students who want to study smarter and use AI honestly
+- Working professionals who want to save time on emails, documents, research and data
+- Small business owners and freelancers who want practical AI workflows
+- Anyone who uses ChatGPT, Claude or Gemini but doesn't fully trust the answers yet
+
+How to use this course: watch the lessons in order from the playlist, try each idea in a free AI tool right after the lesson, and keep the prompts that work for you.
+
+How the course is organised:
+
+How generative AI works - You'll see the difference between AI, machine learning, deep learning and generative AI, what "generative" really means, what tokens are, how models are trained, how attention and transformers work without the maths, why context windows matter and why AI can give different answers to the same question.
+
+Prompting that works - You'll learn the ingredients of a great prompt, zero-shot and few-shot prompting, chain of thought, how to iterate with AI, custom instructions and projects, and context engineering, plus everyday prompt patterns you can reuse.
+
+Creating with AI - You'll use AI to write better emails and documents, and see how AI image, video, voice and music tools work, along with AI help for spreadsheets, data and code.
+
+RAG, tools, agents and MCP - You'll learn why AI sometimes makes things up and how to check it, how RAG lets AI answer from your own documents, how tool use lets AI search and act, what AI agents are, and how MCP connects AI to tools.
+
+Using AI safely and responsibly - You'll cover bias and fairness, privacy and what not to paste into a chatbot, who owns AI-generated content, deepfakes and AI labels, and prompt injection, the biggest AI security risk.
+
+Putting it all together - You'll learn a simple fluency framework, real AI workflows for marketing, operations, support and students, a capstone week in the life of an AI user, career skills that last, and a 30-day AI action plan.
+
+FAQ:
+
+Is this generative AI course really free?
+Yes. All 42 lessons are free on YouTube in one playlist.
+
+Do I need coding skills?
+No. The course is for complete beginners and uses no code.
+
+Which AI tools does the course cover?
+ChatGPT, Claude, Gemini and Copilot, with skills that work across tools.
+
+How long are the lessons?
+Each lesson is short, a few minutes, so you can learn one idea at a time.
+
+Is there a version with quizzes and extra resources?
+The Udemy version of the same course includes quizzes, a glossary, a cheat sheet and a prompt library.
+
+Subscribe for more AI explainers in plain English.
+
+#GenerativeAI #AICourse #ChatGPT #PromptEngineering #LearnAI
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Copyright Notice:-
+Please feel free to leave me a notice if You find this upload inappropriate.
+Contact me personally if You are against an upload in which You may have rights to the Images (or) music, instead of contacting YouTube about a Copyright Infringement.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Any content from this channel re-uploaded by other user without permission will be treated strictly and the channel/video will be suspended according to the YouTube community guidelines.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Channel Owner: Siddam Bharat
+Website: http://siddam.com/
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
