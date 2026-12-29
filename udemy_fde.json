@@ -1,0 +1,71 @@
+{
+ "title": "Forward Deployed Engineer: Become an FDE Step by Step",
+ "subtitle": "Learn discovery, integrations, prototypes, LLM apps, evals, production and security by deploying one AI assistant",
+ "desc": "<p>“This course contains the use of artificial intelligence.”</p>\n<p>Forward Deployed Engineers are some of the most in-demand engineers in AI today. They sit with a customer, understand the real problem, connect the product to messy real-world systems, and take an AI solution all the way to production. This free course teaches you that job from zero, in twelve short lessons.</p>\n<p>We follow one story from start to finish. You are the Forward Deployed Engineer assigned to Northwind Bank, a made-up bank that bought an AI platform and wants an AI assistant for its support team. Every concept appears exactly when the deployment needs it, so you learn why each skill matters, not just what it is called.</p>\n<p><strong>What you will learn in this course:</strong></p>\n<ul>\n<li>What a Forward Deployed Engineer does, and how the role differs from software engineers, solutions architects and consultants</li>\n<li>A real day in the life of an FDE, and which companies hire them</li>\n<li>Discovery: turning a vague customer request into a scoped, measurable problem</li>\n<li>Reading a customer's tech stack: systems, data, owners and constraints</li>\n<li>Integration basics: APIs, authentication, webhooks and data pipelines</li>\n<li>Building a first prototype fast, and deciding what to cut</li>\n<li>LLM apps for FDEs: prompts, retrieval (RAG), tools and agents</li>\n<li>Evals: proving the AI works on the customer's own data</li>\n<li>Going to production: deployment, monitoring, cost and latency</li>\n<li>Security, privacy and compliance reviews in regulated companies</li>\n<li>Customer communication: demos, stakeholders and how to say no</li>\n<li>The full deployment end to end, plus a roadmap to become an FDE</li>\n</ul>\n<p>Every lesson ends with an interview byte: one real interview question and a crisp sample answer you can adapt in your own words. By the end, you will be able to explain the FDE role clearly, walk through a full AI deployment, and prepare confidently for FDE and AI engineering interviews.</p>\n<p>No paid tools are needed. Basic programming knowledge helps, and everything else is explained step by step with clean animations and simple examples.</p>",
+ "goals": [
+  "Explain what a Forward Deployed Engineer does and how the role differs from related jobs",
+  "Turn a vague customer request into a scoped, measurable problem through discovery",
+  "Connect AI products to customer systems with APIs, authentication, webhooks and pipelines",
+  "Build LLM apps with prompts, retrieval (RAG), tools and agents, and prove them with evals",
+  "Take an AI deployment to production with monitoring, cost control, security and clear stakeholder communication"
+ ],
+ "reqs": [
+  "Basic programming knowledge in any language helps",
+  "No prior AI or FDE experience is needed, and no paid tools are required"
+ ],
+ "who": [
+  "Software engineers who want to move into AI engineering or customer-facing engineering roles",
+  "Students and career switchers curious about the Forward Deployed Engineer role",
+  "Solutions engineers, consultants and support engineers who want to build and ship more"
+ ],
+ "welcome": "Welcome to the Forward Deployed Engineer course! Over twelve short lessons you will deploy an AI assistant for Northwind Bank, from the first customer meeting to production. Watch the lessons in order, because the story builds part by part, and practise each interview byte out loud. Let's get started!",
+ "congrats": "Congratulations on finishing the course! You have now walked through a full AI deployment as a Forward Deployed Engineer. Pick one small project, build it end to end with what you learned, and add it to your portfolio this month. Good luck, and please leave a review to tell me what helped you most.",
+ "sections": [
+  [
+   "The FDE role and discovery",
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   "Customer systems and first prototype",
+   [
+    4,
+    5,
+    6
+   ]
+  ],
+  [
+   "LLM apps, evals and production",
+   [
+    7,
+    8,
+    9
+   ]
+  ],
+  [
+   "Security, communication and the full deployment",
+   [
+    10,
+    11,
+    12
+   ]
+  ]
+ ],
+ "lectures": {
+  "1": "What is a Forward Deployed Engineer?",
+  "2": "A day in the life of an FDE, and who hires them",
+  "3": "Discovery: turning a vague ask into a scoped problem",
+  "4": "Reading the customer's tech stack",
+  "5": "Integration basics: APIs, auth, webhooks and pipelines",
+  "6": "Building the first prototype fast",
+  "7": "LLM apps for FDEs: prompts, RAG, tools and agents",
+  "8": "Evals: proving the AI works on customer data",
+  "9": "Going to production: deployment, monitoring, cost and latency",
+  "10": "Security, privacy and compliance",
+  "11": "Customer communication: demos, stakeholders and saying no",
+  "12": "The full deployment end to end, and how to become an FDE"
+ }
+}
